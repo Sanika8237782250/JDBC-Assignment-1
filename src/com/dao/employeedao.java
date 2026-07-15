@@ -26,7 +26,7 @@ public class employeedao {
 		} catch (SQLException e) {
 			e.printStackTrace();
 		}
-		return "Employee register1 succcessfully ";
+		return "Employee register succcessfully ";
 	}
 	//update
 	
